@@ -22,3 +22,16 @@ button {
 li {
     margin-top: 10px;
 }
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.deleteBtn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+}

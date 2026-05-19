@@ -12,9 +12,19 @@ addBtn.addEventListener("click", function () {
     }
 
     const li = document.createElement("li");
-    li.textContent = taskText;
+
+    li.innerHTML = `
+        ${taskText}
+        <button class="deleteBtn">X</button>
+    `;
 
     taskList.appendChild(li);
 
     taskInput.value = "";
+
+    const deleteBtn = li.querySelector(".deleteBtn");
+
+    deleteBtn.addEventListener("click", function () {
+        li.remove();
+    });
 });
